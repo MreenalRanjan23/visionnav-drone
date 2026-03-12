@@ -26,5 +26,9 @@ airsim, ultralytics, torchreid, opencv-python
 How to Run
 Launch AirSim: Start the Unreal Environment (e.g., Blocks or CityEnviron).
 Initialize Python: ```bash
-python airsim_chase.py
+python sh.py
 Engagement: The drone will automatically take off, scan for the designated target, and begin the pursuit.
+
+Architecture
+<img width="1696" height="2528" alt="System Architecture" src="https://github.com/user-attachments/assets/2a19d1dc-3411-4761-a811-1b876513c098" />
+
